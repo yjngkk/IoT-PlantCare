@@ -41,6 +41,10 @@ function getLocalIP() {
 app.use(cors());
 app.use(express.json());
 
+app.get("/", (req, res) => {
+  res.send("PlantCare backend is running ✅");
+});
+
 // Import services
 const sensorSimulator = require("./services/sensorSimulator");
 const plantService = require("./services/plantService");
